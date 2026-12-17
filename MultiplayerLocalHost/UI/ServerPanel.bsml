@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bg>
+    <vertical pad="4">
+        <text text="Local Multiplayer Server" font-size="6" align="Center"/>
+        <text id="status-text" text="Stopped" font-size="4" align="Center"/>
+        <string-setting id="host-ip-input" value="$host-ip" apply-on-change="true"/>
+        <horizontal pad="2">
+            <button id="btn-start" text="Start Server (Host)"/>
+            <button id="btn-stop" text="Stop"/>
+        </horizontal>
+        <button id="btn-connect" text="Connect to IP"/>
+    </vertical>
+</bg>

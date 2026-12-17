@@ -1,0 +1,21 @@
+﻿{
+    "version":  "1.0.0",
+    "files":  {
+                  "BeatTogether.UnifiedServer.exe":  {
+                                                         "size":  88249409,
+                                                         "sha256":  "9fe94ed9fb2e1220dd8f39cce24f08dd71c0b532e4e607119193f43b3b845b1b"
+                                                     },
+                  "appsettings.json":  {
+                                           "size":  1424,
+                                           "sha256":  "82f9b7f2342c1ecac2c491851a91c4da5e0144a3ffad7875611c23e334dba70c"
+                                       },
+                  "cert.pem":  {
+                                   "size":  1134,
+                                   "sha256":  "494abe80990b02eb9418c0dfde4db4d9f4177207754f68ae3eaa037a66fb3021"
+                               },
+                  "enet.dll":  {
+                                   "size":  124928,
+                                   "sha256":  "173d67978d728659202d1753aa69f5b2464e4eb99c889bac426664c32bfb2fcb"
+                               }
+              }
+}

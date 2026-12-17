@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+.backup/
+logs/
+dumps/
+
+# local machine-specific Beat Saber path
+BeatSaberDir.props
+MultiplayerLocalHost/BeatSaberDir.props

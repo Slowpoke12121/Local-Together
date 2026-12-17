@@ -1,0 +1,138 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <AssemblyName>MultiplayerLocalHost</AssemblyName>
+    <RootNamespace>MultiplayerLocalHost</RootNamespace>
+    <Version>3.6.2</Version>
+    <Nullable>enable</Nullable>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="UI\ServerPanel.bsml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="UI\ServerPanel.bsml" />
+    <EmbeddedResource Include="UI\ServerListPanel.bsml" />
+    <EmbeddedResource Include="manifest.json" LogicalName="MultiplayerLocalHost.manifest.json" />
+  </ItemGroup>
+
+  <!-- v3 stage 3: embedded server (built by tools/pack_server.ps1 into build/server.zip).
+       Condition keeps clean checkouts buildable without the artifact. -->
+  <ItemGroup Condition="Exists('..\build\server.zip') And Exists('..\build\server.manifest.json')">
+    <EmbeddedResource Include="..\build\server.zip" LogicalName="MultiplayerLocalHost.server.zip" />
+    <EmbeddedResource Include="..\build\server.manifest.json" LogicalName="MultiplayerLocalHost.server.manifest.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="netstandard" />
+    <Reference Include="mscorlib">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\mscorlib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="HMUI">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\HMUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Main">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\Main.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BeatSaber.ViewSystem">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\BeatSaber.ViewSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BGLib.UnityExtension">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\BGLib.UnityExtension.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="IPA.Loader">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\IPA.Loader.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Zenject">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\Zenject.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Zenject-usage">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\Zenject-usage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SiraUtil">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Plugins\SiraUtil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BSML">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Plugins\BSML.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MultiplayerCore">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Plugins\MultiplayerCore.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BeatSaverSharp">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Libs\BeatSaverSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Libs\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Libs\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Libs\System.IO.Compression.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DataModels">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\DataModels.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BeatmapCore">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\BeatmapCore.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BGNetCore">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\BGNetCore.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GameplayCore">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\GameplayCore.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PlatformUserModel">
+      <HintPath>E:\BSManager\BSInstances\1.40.8\Beat Saber_Data\Managed\PlatformUserModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

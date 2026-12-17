@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bsml xmlns="http://www.nine-dp.org/bsml/v2">
+    <vertical layout="flex" pad="6px">
+        <text text="Local Multiplayer Server" size="14px" font="Bold" align="Center"/>
+        <text id="status-text" text="Stopped" size="9px" align="Center"/>
+        <string-setting id="host-ip-input" value="$host-ip" apply-on-change="true"/>
+        <horizontal layout="center-middle" pad="4px 0px">
+            <button id="btn-start" text="Start Server (Host)" pad="4px 8px"/>
+            <button id="btn-stop" text="Stop" pad="4px 8px"/>
+        </horizontal>
+        <button id="btn-connect" text="Connect to IP" pad="4px 12px"/>
+    </vertical>
+</bsml>

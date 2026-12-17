@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bsml xmlns="http://www.nine-dp.org/bsml/v2">
+    <vertical layout="flex" pad="6px">
+        <text text="Play on" size="14px" font="Bold" align="Center"/>
+        <text id="selected-text" text="Official Servers" size="9px" align="Center"/>
+        <button id="btn-local" text="Local Together" pad="4px 12px"/>
+        <button id="btn-official" text="Official Servers" pad="4px 12px"/>
+    </vertical>
+</bsml>
